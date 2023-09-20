@@ -1,0 +1,2 @@
+Nessa página deixamos nossas considerações finais sobre o PizzaRun, com um link para o perfil do GitHub dos dois desenvolvedores desse projeto e um texto com suas devidas funções.
+![](https://github.com/Ruales7/PizzaRun/blob/main/imagens/10.png)
