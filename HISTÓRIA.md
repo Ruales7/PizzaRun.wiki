@@ -1,0 +1,1 @@
+Aqui deixamos um pedaço da história e objetivos que ocorrerão dentro do jogo para os usuários lerem e na parte inferior temos a seta para voltar![](https://github.com/Ruales7/PizzaRun/blob/main/imagens/3.png)
